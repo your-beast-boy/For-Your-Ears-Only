@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Your Ears Only</title>
+    <link rel="preconnect" href="https://bandcamp.com">
+<link rel="dns-prefetch" href="https://bandcamp.com">
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- OPENING PAGE -->
+
+    <section id="opening" class="page active">
+
+        <p class="eyebrow">#OSBBRS PRESENTS</p>
+
+        <div class="vinyl">
+            <div class="vinyl-label">
+                <img src="us.jpeg" alt="Our picture">
+            </div>
+        </div>
+
+        <h1>For Your Ears Only.</h1>
+        <p class="subtitle">Three songs. One person.</p>
+
+        <button onclick="beginListening()">
+            ▶ &nbsp; Begin listening
+        </button>
+
+        <p class="signature">From your Beast Boy ♡</p>
+
+    </section>
+
+
+    <!-- TRACK 01: TEENAGE BLUE -->
+
+    <section id="dedications" class="page">
+
+        <p class="eyebrow">SIDE A · TRACK 01</p>
+
+        <h1>Teenage Blue</h1>
+        <p class="artist">Dreamgirl</p>
+
+        <button class="cover-button"
+                onclick="revealPlayer(this)"
+                aria-label="Reveal Teenage Blue music player"
+                aria-expanded="false">
+
+            <img src="teenage-blue.jpeg"
+                 class="custom-cover"
+                 alt="Our flower drawing">
+
+            <span class="cover-play">▶</span>
+
+        </button>
+
+<div class="music-player bandcamp-player hidden-player">
+    <iframe
+        src="https://bandcamp.com/EmbeddedPlayer/album=3437682016/size=large/bgcol=333333/linkcol=c5a4e8/artwork=none/tracklist=false/track=333310770/transparent=true/"
+        title="Teenage Blue by Dreamgirl"
+        seamless>
+    </iframe>
+</div>
+
+        <p class="dedication">
+    The beauty of being together and my complete and
+    utter devotion to you, Shamiso.
+
+    I want to slow dance with you in our kitchen at
+    a random hour to this song, and rejoice and
+    celebrate the blessing of doing so.
+
+    You are my only.
+</p>
+
+        <button onclick="showPage('side-b')">
+            Next track →
+        </button>
+
+        <p class="track-number">01 / 03</p>
+
+    </section>
+
+
+    <!-- TRACK 02: SENT FROM ABOVE -->
+
+    <section id="side-b" class="page">
+
+        <p class="eyebrow">SIDE B · TRACK 02</p>
+
+        <h1>Sent from Above</h1>
+        <p class="artist">River Tiber</p>
+
+        <button class="cover-button"
+                onclick="revealPlayer(this)"
+                aria-label="Reveal Sent from Above music player"
+                aria-expanded="false">
+
+            <img src="sent-from-above.jpeg"
+                 class="custom-cover childhood-cover"
+                 alt="Childhood photograph">
+
+            <span class="cover-play">▶</span>
+
+        </button>
+
+        <div class="music-player hidden-player">
+
+            <iframe
+                data-src="https://www.youtube.com/embed/HP__jMCW0sk"
+                title="Sent from Above by River Tiber"
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <p class="dedication">
+    Yesterday, you said God still blesses you even
+    though you don't deserve it.
+
+    Well, imagine me with you.
+
+    Truly sent from Him, wrapped in the warmth,
+    beauty and gift that is yourself.
+
+    You are truly sent from above.
+</p>
+        <button onclick="showPage('side-c')">
+            Next track →
+        </button>
+
+        <p class="track-number">02 / 03</p>
+
+    </section>
+
+
+    <!-- TRACK 03: NEU ROSES -->
+
+    <section id="side-c" class="page">
+
+        <p class="eyebrow">SIDE C · TRACK 03</p>
+
+        <h1>Neu Roses</h1>
+
+        <p class="song-subtitle">
+            (Transgressor's Song)
+        </p>
+
+        <p class="artist">Daniel Caesar</p>
+
+        <button class="cover-button video-cover"
+                onclick="revealPlayer(this)"
+                aria-label="Reveal Neu Roses music player"
+                aria-expanded="false">
+
+            <video id="neu-roses-video"
+                   loop
+                   muted
+                   playsinline
+                   preload="metadata">
+
+                <source src="neu-roses.mp4" type="video/mp4">
+
+            </video>
+
+            <span class="cover-play">▶</span>
+
+        </button>
+
+       <div class="music-player audiomack-player hidden-player">
+
+    <iframe
+        data-src="https://audiomack.com/embed/daniel-caesar/song/neu-roses-transgressors-song-1680937"
+        scrolling="no"
+        width="100%"
+        height="252"
+        frameborder="0"
+        title="Neu Roses (Transgressor's Song)">
+    </iframe>
+
+</div>
+        <p class="dedication">
+    I hear this song, and I don't hear Daniel Caesar
+    or the others. I hear you, my baby.
+
+    I hear your voice, and I sing it with the you
+    that's in my head.
+
+    Please sing to me once again, not because I'm
+    forgetting, but because of how beautiful you sound.
+</p>
+
+        <button onclick="showPage('ending')">
+            Finish listening ♡
+        </button>
+
+        <p class="track-number">03 / 03</p>
+
+    </section>
+
+
+    <!-- ENDING PAGE -->
+
+    <section id="ending" class="page">
+
+        <p class="eyebrow">END OF RECORD</p>
+
+        <div class="vinyl">
+            <div class="vinyl-label">
+                <img src="us.jpeg" alt="Our picture">
+            </div>
+        </div>
+
+        <h1>Until the next record.</h1>
+
+        <p class="subtitle">
+            Three songs. One person. Always you.
+        </p>
+
+        <button onclick="showPage('opening')">
+            ↻ Listen again
+        </button>
+
+        <p class="signature">From your Beast Boy ♡</p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
